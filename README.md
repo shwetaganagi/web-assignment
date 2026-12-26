@@ -83,7 +83,7 @@ GitHub Pages cannot run PHP. For live hosting, use InfinityFree or another PHP/M
 2. Create a subdomain.
 3. Open the hosting file manager or FTP client.
 4. Upload the project files to the `htdocs` public directory.
-5. Visit `https://your-subdomain/ index.php` and test the full form.
+5. Visit `https://your-subdomain/index.php` and test the full form.
 6. Verify the hosted PHP POST result and print workflow before sharing a live URL.
 
 Do not upload credentials, API keys, `.env` files, or personal information.
