@@ -1,0 +1,9 @@
+.git
+.gitignore
+.dockerignore
+.env
+.env.*
+!.env.example
+README.md
+*.log
+.DS_Store

@@ -1,7 +1,7 @@
 <?php
 declare(strict_types=1);
 
-require_once __DIR__ . '/config.php';
+require_once __DIR__ . '/../config.php';
 
 $errors = [];
 $data = [];
@@ -115,12 +115,11 @@ if ($_SERVER['REQUEST_METHOD'] !== 'POST') {
     $data['additional_info'] = $data['additional_info'] !== '' ? $data['additional_info'] : 'None provided';
 }
 
-if ($errors) {
+if ($errors && $_SERVER['REQUEST_METHOD'] === 'POST') {
     http_response_code(400);
 }
 
 if (!$errors) {
-    $_SESSION['csrf_token'] = bin2hex(random_bytes(32));
     $submissionDate = new DateTimeImmutable('now');
     $referenceNumber = 'APP-' . $submissionDate->format('Ymd') . '-' . strtoupper(substr(bin2hex(random_bytes(4)), 0, 8));
 }

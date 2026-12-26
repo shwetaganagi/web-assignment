@@ -1,5 +1,5 @@
 <?php
-require_once __DIR__ . '/config.php';
+require_once __DIR__ . '/../config.php';
 
 $maxYear = (int) date('Y');
 $minYear = $maxYear - 70;
